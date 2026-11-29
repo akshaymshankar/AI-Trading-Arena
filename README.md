@@ -167,6 +167,7 @@ Open this folder in Claude Code and these skills are there (see `AGENTS.md`):
 
 - `/world-mood`: scan the news and read the crowd's emotion.
 - `/short-seller`: check the regime, find a short setup, plan the stop and the cover.
+- **Decision maker** (agent): ask "use the decision-maker on AAPL". `/bullish-call` builds the bull case and `/bearish-call` the bear case, from the same evidence. `/judge-decision` scores both with one fixed formula and gives BUY, SELL or NO ACTION for paper trading. US stocks use current prices; Indian stocks use prices more than 30 days old.
 - The **day-trader** pack (`/trader-scanner`, `/trader-news`, `/trader-entry`, `/trader-exit`, `/trader-timemachine`, `/trader-risk`, `/trader-budget`, `/trader-alerts`, `/trader-analyst`, `/trader-pelosi`) from github.com/Jakeschincariol/day-trader-skill, MIT. Its broker skill is left out, because this project never connects a broker.
 - `/socratic-tutor` from github.com/janestreet/agent_skills, MIT: say "teach me short selling" and it quizzes you to mastery.
 

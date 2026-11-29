@@ -51,8 +51,10 @@ tool runs only while its file matches the reviewed hash in `arena/skill_pins.jso
 
 ## Development agents and skills
 
-- Subagents in `.claude/agents/`: `news-scout`, `bear-strategist`, `risk-reviewer` (run it after safety-related edits).
-- Our skills in `.claude/skills/`: `world-mood`, `short-seller`.
+- Subagents in `.claude/agents/`: `news-scout`, `bear-strategist`, `decision-maker`, `risk-reviewer` (run it after safety-related edits).
+- Our skills in `.claude/skills/`: `world-mood`, `short-seller`, and the decision-maker's three: `bullish-call`, `bearish-call`,
+  `judge-decision`. Both sides argue from one evidence file, and `judge-decision/judge.py` scores them with one symmetric
+  formula that their writing cannot change (`tests/test_judge.py`).
 - Third-party skills (sources and pins in `.claude/skills/SOURCES.md`): the day-trader pack and `socratic-tutor`.
   The pack is long-only and US-only; use `short-seller` for shorts. Its broker skill is left out: this project never
   connects a broker, so where those skills mention `/trader-broker`, stop at the plan.
